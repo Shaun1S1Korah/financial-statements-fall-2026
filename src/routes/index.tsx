@@ -4,14 +4,12 @@ export const Route = createFileRoute('/')({ component: Home })
 
 function Home() {
   return (
-    <div className="p-8">
-<h1 className="text-4xl md:text-5xl font-extrabold text-[#003A62] font-sans text-center mb-2 mt-8">
-  Welcome to QC Baked Goods
-</h1>
-<h2 className="text-2xl md:text-3xl font-semibold text-[#E71939] font-sans text-center border-b-2 border-[#C3D2E1] pb-4 mb-8">
-  Financial Statements
-</h2>
+<div className="max-w-4xl mx-auto px-6 py-12 bg-slate-950 min-h-screen text-slate-100">
+  <div className="border-b border-slate-800 pb-6 mb-8">
+    <h1 className="text-5xl font-bold tracking-tight text-red-500">Welcome to Kissena Baked Goods</h1>
+    <h2 className="mt-2 text-2xl font-medium text-amber-400">Financial Statements</h2>
+  </div>
+  <p className='mx-20 text-lg text-green-200'>We are a new company. Year 2025 is our first full year of operations. On this site, we will disclose the financial statements for our investors.</p>
 
-    </div>
-  )
+</div>  )
 }
