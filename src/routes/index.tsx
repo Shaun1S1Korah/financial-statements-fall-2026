@@ -6,8 +6,8 @@ function Home() {
   return (
     <div>
       <header>
-        <h1 className="text-4xl md:text-5xl font-extrabold text-[#003A62] font-sans text-center mb-2 mt-8">Welcome to Kissena Baked Goods</h1>
-        <p className="text-2xl md:text-3xl font-semibold text-[#E71939] font-sans text-center border-b-2 border-[#C3D2E1] pb-4 mb-8">Financial statements</p>
+        <h1>Welcome to Kissena Baked Goods</h1>
+        <p>Financial statements</p>
       </header>
       <p>
         Kissena Baked Goods is a bakery in{" "}
