@@ -1,6 +1,6 @@
-import { HeadContent, Link, Scripts, createRootRoute } from '@tanstack/react-router'
-import { TanStackRouterDevtoolsPanel } from '@tanstack/react-router-devtools'
 import { TanStackDevtools } from '@tanstack/react-devtools'
+import { createRootRoute, HeadContent, Link, Scripts } from '@tanstack/react-router'
+import { TanStackRouterDevtoolsPanel } from '@tanstack/react-router-devtools'
 
 import appCss from '../styles.css?url'
 
@@ -64,9 +64,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
             </nav>
           </div>
         </header>
-        <main className="max-w-5xl mx-auto px-4 py-8">
-          {children}
-        </main>
+        <main className="max-w-4xl mx-auto px-6 py-12">{children}</main>
         <footer className="border-t border-edge mt-12">
           <div className="max-w-5xl mx-auto px-4 py-6 text-sm text-ink-soft">
             <p>Kissena Baked Goods Inc., Astoria, Queens, New York</p>
