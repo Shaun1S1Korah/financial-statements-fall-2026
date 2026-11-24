@@ -20,6 +20,11 @@ export const Route = createRootRoute({
     ],
     links: [
       {
+        rel: 'icon',
+        type: 'image/svg+xml',
+        href: '/favicon.svg',
+      },
+      {
         rel: 'stylesheet',
         href: appCss,
       },
@@ -40,11 +45,11 @@ function RootDocument({ children }: { children: React.ReactNode }) {
       </head>
       <body suppressHydrationWarning>
         <header className="border-b border-edge">
-          <div className="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between gap-4">
+          <div className="max-w-4xl mx-auto px-6 py-4 flex flex-wrap gap-6 items-center justify-between">
             <Link to="/" className="font-display text-xl font-bold">
               Kissena Baked Goods
             </Link>
-            <nav className="flex items-center gap-6">
+            <nav className="flex flex-wrap gap-6" aria-label="Site menu">
               <Link
                 to="/"
                 className="text-ink-soft hover:text-ink"
@@ -54,36 +59,35 @@ function RootDocument({ children }: { children: React.ReactNode }) {
                 Home
               </Link>
               <Link
-                to="/disclosures"
-                className="text-ink-soft hover:text-ink"
-                activeProps={{ className: 'font-semibold underline decoration-brand underline-offset-8' }}
-                activeOptions={{ exact: true }}
-              >
-                Disclosures
-              </Link>
-              <Link
                 to="/income-statement"
                 className="text-ink-soft hover:text-ink"
-                activeProps={{ className: "font-semibold underline decoration-brand underline-offset-8" }}
+                activeProps={{ className: 'font-semibold underline decoration-brand underline-offset-8' }}
               >
                 Income Statement
               </Link>
               <Link
                 to="/balance-sheet"
                 className="text-ink-soft hover:text-ink"
-                activeProps={{ className: "font-semibold underline decoration-brand underline-offset-8" }}
+                activeProps={{ className: 'font-semibold underline decoration-brand underline-offset-8' }}
               >
                 Balance Sheet
+              </Link>
+              <Link
+                to="/disclosures"
+                className="text-ink-soft hover:text-ink"
+                activeProps={{ className: 'font-semibold underline decoration-brand underline-offset-8' }}
+              >
+                Disclosures
               </Link>
             </nav>
           </div>
         </header>
         <main className="max-w-4xl mx-auto px-6 py-12">{children}</main>
-        <footer className="border-t border-edge mt-12">
-          <div className="max-w-5xl mx-auto px-4 py-6 text-sm text-ink-soft">
+        <footer className="border-t border-edge mt-16 py-8 text-ink-soft">
+          <div className="max-w-4xl mx-auto px-6">
             <p>Kissena Baked Goods Inc., Astoria, Queens, New York</p>
-            <p className="mt-1">© 20X5 Kissena Baked Goods Inc.</p>
-            <p className="mt-1">A fictional company used for accounting examples.</p>
+            <p>© 20X5 Kissena Baked Goods Inc.</p>
+            <p>A fictional company used for accounting examples.</p>
           </div>
         </footer>
         <TanStackDevtools
