@@ -20,12 +20,13 @@ export const Route = createRootRoute({
     ],
     links: [
       {
-        rel: 'stylesheet',
-        href: appCss,
+        rel: 'icon',
+        type: 'image/svg+xml',
+        href: '/favicon.svg',
       },
       {
         rel: 'stylesheet',
-        href: 'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=IBM+Plex+Sans:wght@400;600;700&display=swap',
+        href: appCss,
       },
       {
         rel: 'icon',
@@ -46,7 +47,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
       <body suppressHydrationWarning>
         <header className="border-b border-edge">
           <div className="max-w-4xl mx-auto px-6 py-4 flex flex-wrap gap-6 items-center justify-between">
-            <Link to="/" className="font-display text-xl">
+            <Link to="/" className="font-display text-xl font-bold">
               Kissena Baked Goods
             </Link>
             <nav className="flex flex-wrap gap-6" aria-label="Site menu">
@@ -76,7 +77,6 @@ function RootDocument({ children }: { children: React.ReactNode }) {
                 to="/disclosures"
                 className="text-ink-soft hover:text-ink"
                 activeProps={{ className: 'font-semibold underline decoration-brand underline-offset-8' }}
-                activeOptions={{ exact: true }}
               >
                 Disclosures
               </Link>
