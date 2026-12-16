@@ -47,12 +47,6 @@ function Home() {
       <p className="mt-6 text-lg text-ink-soft max-w-2xl">
         In 20X5, net sales were $1,500,000 and net income was $230,000.
         These illustrative financial statements describe the year ended December 31, 20X5.
-        Kissena Baked Goods is a bakery in Astoria, Queens, New York.{" "}
-        <a href="https://db-sales-weld.vercel.app"
-          target="_blank" rel="noopener noreferrer" className="text-brand underline hover:text-ink">
-          DB Sales
-        </a>. It sells a wholesale line and accepts custom cake orders, including weddings.
-        {" "}<span>(The location link opens a new tab.)</span>
       </p>
     </div>
   )
